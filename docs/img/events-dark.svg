@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 334" width="960" height="334" role="img" aria-labelledby="t d">
+<title id="t">How EVENTS sets the event pairs, velocity periods and interferogram sequence</title>
+<desc id="d">Schematic time line of 26 images with a quake and an eruption. One pair spans each event, from the last image before it to the first image after it. The velocity periods are pre-quake and post-eruption; the one image between the two events is too few for a period and is left out. The interferogram sequence runs from the last image before the first event to the last image of that year.</desc>
+<line x1="782.4" y1="118" x2="782.4" y2="270" stroke="#3d444d" stroke-width="1.5" stroke-dasharray="2 4"/>
+<text x="782.4" y="110.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9198a1" text-anchor="middle">new year</text>
+<line x1="40" y1="172" x2="926" y2="172" stroke="#9198a1" stroke-width="1.5"/>
+<path d="M926 167 L936 172 L926 177 Z" fill="#9198a1"/>
+<text x="936.0" y="160.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="end">time</text>
+<rect x="50.0" y="194" width="423.2" height="26" rx="7" fill="#15282b" stroke="#4fd1c0" stroke-width="1.2"/>
+<text x="261.6" y="211.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle"><tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#4fd1c0" font-weight="700">VEL_PERIODS</tspan>  pre-quake: 13 dates</text>
+<rect x="520.4" y="194" width="389.6" height="26" rx="7" fill="#15282b" stroke="#4fd1c0" stroke-width="1.2"/>
+<text x="715.2" y="211.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle"><tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#4fd1c0" font-weight="700">VEL_PERIODS</tspan>  post-eruption: 12 dates</text>
+<rect x="487.8" y="194" width="18" height="26" rx="5" fill="none" stroke="#9198a1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="496.8" y1="220" x2="496.8" y2="234" stroke="#9198a1" stroke-width="1"/>
+<text x="496.8" y="248.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="middle">quake-to-eruption: 1 date, fewer than VEL_MIN_DATES, left out</text>
+<path d="M463.2 279 V286 H765.6 V279" fill="none" stroke="#f0b04a" stroke-width="1.8"/>
+<text x="614.4" y="306" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#e6edf3" text-anchor="middle"><tspan font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#f0b04a" font-weight="700">IFG_SEQUENCE</tspan>  last image before the first event → last image of that year</text>
+<text x="40.0" y="18.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="start">EVENTS="quake:2025-07-29T23:24 eruption:2025-08-03T00:00"   (UTC; schematic image dates)</text>
+<line x1="486.7" y1="44" x2="486.7" y2="186" stroke="#ff7b72" stroke-width="1.6" stroke-dasharray="5 3"/>
+<text x="479.7" y="50.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ff7b72" text-anchor="end">quake</text>
+<line x1="508.6" y1="44" x2="508.6" y2="186" stroke="#ff7b72" stroke-width="1.6" stroke-dasharray="5 3"/>
+<text x="515.6" y="50.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ff7b72" text-anchor="start">eruption</text>
+<path d="M463.2 165 Q480.0 110 496.8 165" fill="none" stroke="#58a6ff" stroke-width="2.2"/>
+<path d="M496.8 165 Q513.6 110 530.4 165" fill="none" stroke="#58a6ff" stroke-width="2.2"/>
+<text x="447.2" y="128" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#58a6ff" text-anchor="end">QC_IFG_PAIRS  IFG_EXPORT_PAIRS</text>
+<text x="447.2" y="147.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#e6edf3" text-anchor="end">one pair per event: last image before → first image after</text>
+<circle cx="60.0" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="93.6" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="127.2" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="160.8" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="194.4" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="228.0" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="261.6" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="295.2" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="328.8" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="362.4" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="396.0" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="429.6" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="463.2" cy="172" r="6" fill="#58a6ff" stroke="#0d1117" stroke-width="2"/>
+<circle cx="496.8" cy="172" r="6" fill="#58a6ff" stroke="#0d1117" stroke-width="2"/>
+<circle cx="530.4" cy="172" r="6" fill="#58a6ff" stroke="#0d1117" stroke-width="2"/>
+<circle cx="564.0" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="597.6" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="631.2" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="664.8" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="698.4" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="732.0" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="765.6" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="799.2" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="832.8" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="866.4" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+<circle cx="900.0" cy="172" r="5" fill="#9198a1" stroke="#0d1117" stroke-width="2"/>
+</svg>
